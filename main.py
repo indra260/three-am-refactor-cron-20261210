@@ -1,23 +1,23 @@
-"""Write the 3 A.M. refactor commit message entry.
+"""The 3 A.M. Refactor Commit Message, in One Line.
 
-Deterministic by design: every run writes the same single sentence to
-/output/entry.txt with no trailing newline, so the judged text is
-byte-identical across the grader's two runs. The line is 82 characters:
-a diffstat that almost balances, and one extra line with consequences.
+Writes the single entry line to /output/entry.txt. Deterministic,
+standard library only, no input, no network.
 """
 
 from pathlib import Path
 
 ENTRY = (
-    "refactor(03:14): -4,812 lines, +4,813 lines; "
-    "the extra line now owns the database."
+    "refactor(03:07): merged the three user tables into one; "
+    "they seemed lonely and mostly agreed."
 )
 
 
 def main() -> None:
+    # Competition gate: UTF-8 text of 1 to 160 characters.
+    assert 1 <= len(ENTRY) <= 160, len(ENTRY)
     output = Path("/output/entry.txt")
     output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(ENTRY, encoding="utf-8")
+    output.write_text(ENTRY + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
