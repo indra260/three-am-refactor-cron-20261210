@@ -1,15 +1,16 @@
 """Write the 3 A.M. refactor commit message entry.
 
-The program is intentionally deterministic: every run writes exactly the
-same single sentence to /output/entry.txt, with no trailing newline, so
-the judged text stays byte-identical between the grader's two runs.
+Deterministic by design: every run writes the same single sentence to
+/output/entry.txt with no trailing newline, so the judged text is
+byte-identical across the grader's two runs. The line is 82 characters:
+a diffstat that almost balances, and one extra line with consequences.
 """
 
 from pathlib import Path
 
 ENTRY = (
-    "refactor(03:12): renamed every variable for clarity, merged auth "
-    "into billing, and taught the cron job to approve its own pull requests."
+    "refactor(03:14): -4,812 lines, +4,813 lines; "
+    "the extra line now owns the database."
 )
 
 
