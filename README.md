@@ -1,6 +1,8 @@
 # The 3 A.M. Refactor Commit Message, in One Line
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-u--kiencx--the--3--a--m--refactor--commit--message--in--one--line--4133ac15-blue)](https://make.fun/competitions/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15)
+[![make.fun](https://make.fun/badge/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15.svg)](https://make.fun/bounty/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15)
+[![rank](https://make.fun/badge/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15/indra260/three-am-refactor-cron-20261210/rank.svg)](https://make.fun/bounty/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15/leaderboard)
+[![reward](https://make.fun/badge/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15/indra260/three-am-refactor-cron-20261210/reward.svg)](https://make.fun/bounty/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15)
 [![GitHub repository](https://img.shields.io/badge/github-indra260%2Fthree--am--refactor--cron--20261210-black)](https://github.com/indra260/three-am-refactor-cron-20261210)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
